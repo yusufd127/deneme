@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kimlik ve Adres Bilgilerim</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #edf1f5;
+      color: #2d3748;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .container {
+      width: 100%;
+      max-width: 400px;
+      background: #edf1f5;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      position: relative;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 16px;
+      background: #fff;
+    }
+    header svg { width: 24px; height: 24px; color: #2d3748; }
+    header h1 { font-size: 16px; font-weight: 600; }
+    main { flex: 1; padding: 16px; padding-bottom: 96px; }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      border: 1px solid #dde3ea;
+      padding: 16px;
+    }
+    .card h2 { font-size: 14px; font-weight: 600; margin-bottom: 16px; }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 6px 0;
+      border-bottom: 1px solid #edf1f5;
+    }
+    .row:last-of-type { border-bottom: none; }
+    .row .label { font-size: 12px; color: #636e7f; flex-shrink: 0; }
+    .row .value { font-size: 12px; font-weight: 500; color: #1a202c; text-align: right; }
+    .note {
+      font-size: 10px;
+      color: #718096;
+      margin-top: 16px;
+      line-height: 1.6;
+    }
+    .btn-wrap { display: flex; justify-content: center; margin-top: 16px; }
+    .btn {
+      background: #0c7fd6;
+      color: #fff;
+      border: none;
+      padding: 10px 32px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    nav {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      max-width: 400px;
+      background: #fff;
+      border-top: 1px solid #dde3ea;
+      display: flex;
+      justify-content: space-around;
+      padding: 8px 0;
+    }
+    .nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+    }
+    .nav-item svg { width: 20px; height: 20px; color: #718096; }
+    .nav-item span { font-size: 10px; color: #718096; }
+    .nav-item.active svg { color: #0c7fd6; }
+    .nav-item.active span { color: #0c7fd6; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+      <h1>Kimlik ve Adres Bilgilerim</h1>
+    </header>
+    <main>
+      <div class="card">
+        <h2>Kimlik &amp; Adres Bilgilerim</h2>
+        <div class="row"><span class="label">Ad Soyadı</span><span class="value">isim</span></div>
+        <div class="row"><span class="label">Baba Adı</span><span class="value">babaisim</span></div>
+        <div class="row"><span class="label">Anne Adı</span><span class="value">anneisim</span></div>
+        <div class="row"><span class="label">Doğum Yeri</span><span class="value">doğduğun yer</span></div>
+        <div class="row"><span class="label">Doğum Tarihi</span><span class="value">18.12.2008</span></div>
+        <div class="row"><span class="label">Adres</span><span class="value">yaşadığın yer</span></div>
+        <div class="row"><span class="label">Güncelleme Tarihi</span><span class="value">17.09.2025</span></div>
+        <p class="note">Burada yer alan bilgiler T.C. Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü'nden yakınlarımızın yakınlık güncelleme tarihinde alınmıştır. "YENİLE" düğmesine basarsanız öğrenin bilgilerinizde hata var ise, size en yakın Nüfus Dairesine başvurmanız gerekmektedir.</p>
+        <div class="btn-wrap"><button class="btn">YENİLE</button></div>
+      </div>
+    </main>
+    <nav>
+      <div class="nav-item">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-4 0a1 1 0 01-1-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 01-1 1h-2z"/></svg>
+        <span>Anasayfa</span>
+      </div>
+      <div class="nav-item">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path stroke-linecap="round" d="M21 21l-4.35-4.35"/></svg>
+        <span>Arama</span>
+      </div>
+      <div class="nav-item">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+        <span>Hizmetler</span>
+      </div>
+      <div class="nav-item active">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <span>Profilim</span>
+      </div>
+    </nav>
+  </div>
+</body>
+</html>
